@@ -277,7 +277,7 @@ spec:
       - env:
         - name: SHIBBOLETH_ENTITY_ID
           value: https://webmail.example.org/shibboleth-sp
-        image: registry.example.org/shibboleth-sp/shibboleth-sp:0.1.0
+        image: registry.example.org/shibboleth-sp/shibboleth-sp:0.2.0  # trixie base: libsaml13 3.3.1-2+deb13u1 (DSA-6670-1) + SP 3.5.0 (DSA-6671-1)
         imagePullPolicy: IfNotPresent
         livenessProbe:
           failureThreshold: 3

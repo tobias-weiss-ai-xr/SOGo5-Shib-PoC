@@ -52,8 +52,8 @@ mail-client path (green):
 
 ```bash
 # 1. Build the SP sidecar image and push it to your registry
-docker build -t registry.example.org/shibboleth-sp/shibboleth-sp:0.1.0 image/
-docker push registry.example.org/shibboleth-sp/shibboleth-sp:0.1.0
+docker build -t registry.example.org/shibboleth-sp/shibboleth-sp:0.2.0 image/  # trixie base: libsaml13 (DSA-6670-1), SP 3.5.0 (DSA-6671-1)
+docker push registry.example.org/shibboleth-sp/shibboleth-sp:0.2.0
 
 # 2. Point k8s/kustomization.yaml at your registry, image tags and hostname
 # 3. Deploy

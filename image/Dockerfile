@@ -13,7 +13,7 @@
 # Runs non-root (uid 1001) with file-capability cap_net_bind_service so Apache
 # can bind port 80 without running as root / extra container caps.
 
-FROM debian:bookworm-slim
+FROM debian:trixie-slim  # TEMP-1155910-5067A0: bslt libsaml13 3.3.1-2+deb13u1 (DSA-6670-1) + SP 3.5.0 (DSA-6671-1)
 
 RUN apt-get update && \
     apt-get install -y --no-install-recommends \
